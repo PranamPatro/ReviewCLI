@@ -256,7 +256,7 @@ async function main() {
     try {
       const aiSummary = await getOpenAISummary(results);
       if (aiSummary) {
-        console.log("\nAI-generated review summary:\n");
+        console.log("\nAI-generated review summaries:\n");
         console.log(aiSummary);
       }
     } catch (error) {
